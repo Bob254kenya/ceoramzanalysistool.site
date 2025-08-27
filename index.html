@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CeoramzTraders Analyzer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1 class="header-ceo">CEORAMZ ANALYSIS TOOL</h1>
+    <div class="social-links">
+      <a
+        href="https://www.youtube.com/@DjRamz254thegameattacker"
+        target="_blank"
+        ><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" />
+        YouTube</a
+      >
+      <a href="https://www.facebook.com/roberto.nyaundi.7" target="_blank"
+        ><img src="https://cdn-icons-png.flaticon.com/512/1384/1384053.png" />
+        Facebook</a
+      >
+      <a href="https://wa.me/254757261120" target="_blank"
+        ><img src="https://cdn-icons-png.flaticon.com/512/1384/1384055.png" />
+        WhatsApp</a
+      >
+      <a href="https://www.tiktok.com/@ceoramz" target="_blank"
+        ><img src="https://cdn-icons-png.flaticon.com/512/3046/3046126.png" />
+        TikTok</a
+      >
+    </div>
+
+    <div class="controls">
+      <label
+        >Tick Count:
+        <input type="number" id="tickCount" value="1000" min="1" max="2000"
+      /></label>
+
+      <label
+        >Contract:
+        <select id="contractType">
+          <option value="evenodd">Even/Odd</option>
+          <option value="overunder">Over/Under</option>
+          <option value="risefall">Rise/Fall</option>
+        </select>
+      </label>
+      <label
+        >Market:
+        <select id="marketGroup">
+          <option value="vol">Volatility</option>
+          <option value="bull">Bull</option>
+          <option value="bear">Bear</option>
+          <option value="jump">Jump</option>
+        </select>
+      </label>
+      <button id="resetSignal" onclick="resetSignals()">🔄 Reset Signal</button>
+    </div>
+
+    <div id="volGrid" class="row"></div>
+    <script src="index.js"></script>
+  </body>
+</html>

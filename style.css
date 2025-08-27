@@ -1,0 +1,267 @@
+body {
+  font-family: Arial, sans-serif;
+  background: rgb(19, 110, 141);
+  margin: 0;
+  font-size: larger;
+  color: white;
+}
+.header-ceo {
+  text-align: center;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: #6c4c4c;
+  border-radius: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+  background: #f0f0f0;
+  border-radius: 10px;
+  color: #1247b2;
+  position: sticky;
+  top: 60px;
+  z-index: 999;
+  flex-wrap: wrap;
+}
+.controls label {
+  font-weight: bold;
+}
+.controls select,
+.controls input {
+  width: 90px;
+  padding: 6px;
+  border-radius: 6px;
+  font-size: 13px;
+  border: 1px solid #cbd5e1;
+}
+.row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+}
+.vol-container {
+  background: #cad6ca;
+  border: 3px solid #8ec78b;
+  padding: 10px;
+  color: #112870;
+  border-radius: 12px;
+  width: 100%;
+  box-sizing: border-box;
+  margin: auto;
+}
+@media (max-width: 600px) {
+  .row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .vol-container {
+    font-size: 14px;
+    padding: 8px;
+  }
+}
+.vol-title {
+  font-weight: bold;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.vol-title small {
+  font-weight: normal;
+  font-size: 12px;
+  color: #334155;
+}
+
+.digit {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 14px;
+  margin: 2px;
+  display: inline-block;
+}
+.odd {
+  background: #e91111;
+  color: white;
+}
+.even {
+  background: #08871f;
+  color: white;
+}
+.rise {
+  background: #00e676;
+  color: black;
+}
+.fall {
+  background: #e91111;
+  color: white;
+}
+.over {
+  background: green;
+  color: white;
+}
+.under {
+  background: red;
+  color: white;
+}
+.selected-digit {
+  background: blue !important;
+  color: white !important;
+  border-radius: 12px;
+}
+
+.prediction-box {
+  padding: 6px;
+  font-weight: bold;
+  border-radius: 8px;
+  margin-top: 6px;
+}
+.signal-over {
+  background: #2e7d32;
+  color: #fff;
+}
+.signal-under {
+  background: #c62828;
+  color: #fff;
+}
+.signal-neutral {
+  background: #322525;
+  color: #ffd6de;
+}
+
+.comparison-box {
+  margin: 6px 0;
+  background: #e0fbff;
+  color: #113a8a;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 6px;
+}
+.comparison-line {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 4px 0;
+  flex-wrap: wrap;
+}
+.badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  color: #0f172a;
+  display: inline-block;
+}
+.badge-win {
+  background: #0ea5e9;
+  color: white;
+}
+.badge-alt {
+  background: #6366f1;
+  color: white;
+}
+.badge-warn {
+  background: #ef4444;
+  color: white;
+}
+
+.digit-buttons {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.digit-btn {
+  padding: 4px 8px;
+  border: none;
+  border-radius: 6px;
+  background: #e2e8f0;
+  cursor: pointer;
+  font-weight: bold;
+  color: #0f172a;
+}
+.digit-btn.active {
+  background: #2563eb;
+  color: white;
+}
+
+.pattern-box {
+  margin-top: 8px;
+  background: transparent;
+  color: rgb(184, 8, 8);
+  font-weight: bold;
+  border-radius: 8px;
+}
+.pattern-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.pattern-item {
+  background: #0b3a49;
+  color: #e6fbff;
+  border-radius: 8px;
+  padding: 6px;
+}
+.pattern-item.top-over {
+  background: #1e3a1e;
+  color: #dcfce7;
+  border: 2px solid #34d399;
+} /* top over pattern highlight */
+.pattern-item.top-under {
+  background: #431717;
+  color: #fee2e2;
+  border: 2px solid #f87171;
+} /* top under pattern highlight */
+
+.last-digits {
+  margin-top: 6px;
+}
+.social-links {
+  display: flex;
+  gap: 10px;
+  margin: 10px;
+  justify-content: center;
+  padding: 10px;
+  background: #f1f1f1;
+  border-radius: 10px;
+  flex-wrap: wrap;
+}
+.social-links a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  font-weight: bold;
+  color: #333;
+  background: #f1f1f1;
+  padding: 10px;
+  border-radius: 12px;
+  transition: 0.3s;
+  gap: 20px;
+}
+.social-links a:hover {
+  background: #ddd;
+}
+.social-links img {
+  width: 24px;
+  height: 24px;
+  margin-right: 5px;
+}
+
+#resetSignal {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  background: #444;
+  color: white;
+  transition: 0.3s;
+}
+#resetSignal:hover {
+  background: #666;
+}
